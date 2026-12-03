@@ -1,4 +1,4 @@
-# 🎲🎲 GNU Backgammon — PostgreSQL Database Setup ⚡
+# 🎲🎲 GNU Backgammon — PostgreSQL Database Setup
 > **⚡ RAW INTERFACE // postsonde·**  
 > Automated, interactive setup script to fix the broken database connection in **GNU Backgammon (`gnubg`)** on Debian, MX Linux, and Ubuntu.
 
