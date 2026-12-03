@@ -35,7 +35,7 @@ Make sure **GNU Backgammon is closed**, open your terminal, and run:
 
 ### Option A: One-Liner (No Download Needed)
 ```bash
-bash <(curl -fsSL https://githubusercontent.com/postsonde/postsonde-gnubg-postgres/postsonde-gnubg-postgres.sh)
+bash <(curl -fsSL https://githubusercontent.com/postsonde/postsonde-gnubg-postgres/main/postsonde-gnubg-postgres.sh)
 ```
 *(Uses `bash <(...)` so interactive username and password prompts work properly.)*
 
