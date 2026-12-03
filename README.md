@@ -34,12 +34,20 @@ This script automates the entire setup in seconds so anyone can start tracking m
 Make sure **GNU Backgammon is closed**, open your terminal, and run:
 
 ### Option A: One-Liner (No Download Needed)
+
+![Bash](https://img.shields.io/badge/Bash-000000?logo=gnubash&logoColor=50FA7B)
+![Shell](https://img.shields.io/badge/Shell-50FA7B)
+
 ```bash
 bash <(curl -fsSL https://githubusercontent.com/postsonde/postsonde-gnubg-postgres/main/postsonde-gnubg-postgres.sh)
 ```
 *(Uses `bash <(...)` so interactive username and password prompts work properly.)*
 
 ### Option B: Download & Run Locally (for `--status`, `--backup`, `--uninstall`)
+
+![Bash](https://img.shields.io/badge/Bash-000000?logo=gnubash&logoColor=50FA7B)
+![Shell](https://img.shields.io/badge/Shell-50FA7B)
+
 ```bash
 curl -fsSLO https://raw.githubusercontent.com/postsonde/postsonde-gnubg-postgres/main/postsonde-gnubg-postgres.sh
 chmod +x postsonde-gnubg-postgres.sh
@@ -70,6 +78,10 @@ OPTIONS:
 ```
 
 ### Examples
+
+![Bash](https://img.shields.io/badge/Bash-000000?logo=gnubash&logoColor=50FA7B)
+![Shell](https://img.shields.io/badge/Shell-50FA7B)
+
 * **Check if everything is running properly:**
   ```bash
   ./postsonde-gnubg-postgres.sh --status
