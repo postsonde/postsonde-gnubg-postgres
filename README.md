@@ -79,18 +79,19 @@ OPTIONS:
 
 ### Examples
 
-![Bash](https://img.shields.io/badge/Bash-000000?logo=gnubash&logoColor=50FA7B)
-![Shell](https://img.shields.io/badge/Shell-50FA7B)
 
-* **Check if everything is running properly:**
+* ![Bash](https://img.shields.io/badge/Bash-000000?logo=gnubash&logoColor=50FA7B)
+![Shell](https://img.shields.io/badge/Shell-50FA7B)**Check if everything is running properly:**
   ```bash
   ./postsonde-gnubg-postgres.sh --status
   ```
-* **Export all your match statistics to an `.sql` file:**
+* ![Bash](https://img.shields.io/badge/Bash-000000?logo=gnubash&logoColor=50FA7B)
+![Shell](https://img.shields.io/badge/Shell-50FA7B)**Export all your match statistics to an `.sql` file:**
   ```bash
   ./postsonde-gnubg-postgres.sh --backup
   ```
-* **Cleanly remove the database setup (without deleting `gnubg` or your saved matches):**
+* ![Bash](https://img.shields.io/badge/Bash-000000?logo=gnubash&logoColor=50FA7B)
+![Shell](https://img.shields.io/badge/Shell-50FA7B)**Cleanly remove the database setup (without deleting `gnubg` or your saved matches):**
   ```bash
   ./postsonde-gnubg-postgres.sh --uninstall
   ```
